@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="dcShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#082417" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#F2F9F4"/>
+  <!-- Swiss Grid Lines -->
+  <line x1="0" y1="300" x2="1200" y2="300" stroke="#D4E6D9" stroke-width="1.5"/>
+  <line x1="0" y1="600" x2="1200" y2="600" stroke="#D4E6D9" stroke-width="1.5"/>
+  <line x1="400" y1="0" x2="400" y2="900" stroke="#D4E6D9" stroke-width="1.5"/>
+  <line x1="800" y1="0" x2="800" y2="900" stroke="#D4E6D9" stroke-width="1.5"/>
+
+  <!-- Poster 1: Main Swiss Event Poster -->
+  <g filter="url(#dcShadow)" transform="translate(80, 80)">
+    <rect width="460" height="740" rx="20" fill="#0B7A4B"/>
+    <circle cx="340" cy="140" r="140" fill="#10B981" opacity="0.45"/>
+    <circle cx="130" cy="600" r="170" fill="#084C2E" opacity="0.65"/>
+    <text x="38" y="68" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="3" fill="#A7F3D0">ANNUAL CREATIVE EVENT</text>
+    <text x="38" y="168" font-family="system-ui, sans-serif" font-size="76" font-weight="900" fill="#FFFFFF">DESIGN</text>
+    <text x="38" y="244" font-family="system-ui, sans-serif" font-size="76" font-weight="900" fill="#6EE7B7">CON 26</text>
+    <rect x="38" y="286" width="384" height="4" fill="#FFFFFF" opacity="0.35"/>
+    <text x="38" y="346" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Real-Time Social Visual Kit</text>
+    <text x="38" y="380" font-family="system-ui, sans-serif" font-size="16" fill="#D8F3DC">Keynote Recaps · Speaker Quote Banners</text>
+    <rect x="38" y="540" width="384" height="160" rx="18" fill="#FFFFFF"/>
+    <text x="64" y="596" font-family="system-ui, sans-serif" font-size="38" font-weight="900" fill="#0B7A4B">1.8M</text>
+    <text x="64" y="624" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#385143">EVENT IMPRESSIONS</text>
+    <text x="240" y="596" font-family="system-ui, sans-serif" font-size="38" font-weight="900" fill="#0C1F15">#1</text>
+    <text x="240" y="624" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#385143">TRENDING ON X</text>
+    <text x="64" y="672" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B7A4B">3,200+ Live Attendee Mentions</text>
+  </g>
+
+  <!-- Card 2: Speaker Spotlight Card -->
+  <g filter="url(#dcShadow)" transform="translate(590, 90)">
+    <rect width="530" height="330" rx="22" fill="#FFFFFF"/>
+    <rect x="28" y="28" width="160" height="274" rx="16" fill="#0C1F15"/>
+    <circle cx="108" cy="130" r="44" fill="#10B981"/>
+    <rect x="58" y="190" width="100" height="60" rx="30" fill="#34D399"/>
+    <text x="216" y="68" font-family="system-ui, sans-serif" font-size="12" font-weight="800" letter-spacing="2" fill="#0B7A4B">KEYNOTE SPEAKER CARD</text>
+    <text x="216" y="120" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#0C1F15">“Visual clarity wins</text>
+    <text x="216" y="158" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#0B7A4B">attention at scale.”</text>
+    <rect x="216" y="200" width="280" height="44" rx="12" fill="#E6F5EB"/>
+    <text x="236" y="227" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B7A4B">STAGE A · LIVE RECAP CAROUSEL</text>
+    <text x="216" y="282" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#60786A">Figma · Illustrator · After Effects</text>
+  </g>
+
+  <!-- Card 3: Live Story Frame Strip -->
+  <g filter="url(#dcShadow)" transform="translate(590, 460)">
+    <rect width="250" height="360" rx="22" fill="#0C1F15"/>
+    <rect x="20" y="20" width="210" height="190" rx="14" fill="#10B981"/>
+    <text x="40" y="130" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#081C15">LIVE</text>
+    <text x="40" y="168" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">DAY 02</text>
+    <text x="24" y="256" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Attendee Story Kit</text>
+    <text x="24" y="284" font-family="system-ui, sans-serif" font-size="13" fill="#A7F3D0">Instant template drops</text>
+    <rect x="24" y="306" width="140" height="28" rx="14" fill="#0B7A4B"/>
+    <text x="94" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">9:16 VERTICAL</text>
+  </g>
+
+  <g filter="url(#dcShadow)" transform="translate(870, 460)">
+    <rect width="250" height="360" rx="22" fill="#FFFFFF" stroke="#C6DFCD" stroke-width="2"/>
+    <text x="26" y="60" font-family="system-ui, sans-serif" font-size="12" font-weight="800" letter-spacing="1.8" fill="#0B7A4B">RECAP DECK</text>
+    <rect x="26" y="88" width="198" height="90" rx="14" fill="#E6F5EB"/>
+    <text x="44" y="140" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#0B7A4B">120+ Slides</text>
+    <rect x="26" y="196" width="198" height="60" rx="12" fill="#F4FAF6"/>
+    <text x="44" y="232" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0C1F15">Same-Hour Publishing</text>
+    <rect x="26" y="274" width="198" height="58" rx="12" fill="#0B7A4B"/>
+    <text x="125" y="309" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">DESIGNCON KIT</text>
+  </g>
+</svg>

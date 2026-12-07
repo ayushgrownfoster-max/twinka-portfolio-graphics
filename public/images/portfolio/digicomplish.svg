@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="digiBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4FAF6"/>
+      <stop offset="100%" stop-color="#E1F2E7"/>
+    </linearGradient>
+    <filter id="digiShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0C2D1B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#digiBg)"/>
+
+  <!-- Slide 1: Executive LinkedIn Banner & Deck -->
+  <g filter="url(#digiShadow)" transform="translate(80, 95)">
+    <rect width="620" height="360" rx="22" fill="#0B7A4B"/>
+    <rect x="36" y="34" width="175" height="28" rx="14" fill="#10B981"/>
+    <text x="123" y="53" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#081C15">LINKEDIN CAROUSEL DECK</text>
+    <text x="36" y="118" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF">Digicomplish</text>
+    <text x="36" y="160" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#A7F3D0">Executive Thought Leadership</text>
+    <text x="36" y="204" font-family="system-ui, sans-serif" font-size="16" fill="#D8F3DC">Turning RPO &amp; Hiring Insights into Qualified Inbound Pipeline</text>
+    <g transform="translate(36, 244)">
+      <rect x="0" y="0" width="170" height="80" rx="14" fill="#084C2E"/>
+      <text x="20" y="38" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">240K+</text>
+      <text x="20" y="60" font-family="system-ui, sans-serif" font-size="12" fill="#A7F3D0">Impressions</text>
+
+      <rect x="188" y="0" width="170" height="80" rx="14" fill="#084C2E"/>
+      <text x="208" y="38" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#34D399">42</text>
+      <text x="208" y="60" font-family="system-ui, sans-serif" font-size="12" fill="#A7F3D0">Inbound Meetings</text>
+
+      <rect x="376" y="0" width="170" height="80" rx="14" fill="#FFFFFF"/>
+      <text x="396" y="38" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#0B7A4B">4.6x</text>
+      <text x="396" y="60" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#385143">Network Growth</text>
+    </g>
+  </g>
+
+  <!-- Slide 2, 3, 4 Carousel Spread -->
+  <g filter="url(#digiShadow)" transform="translate(80, 495)">
+    <rect width="330" height="310" rx="20" fill="#FFFFFF"/>
+    <rect x="24" y="24" width="282" height="52" rx="12" fill="#E6F5EB"/>
+    <text x="42" y="56" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0B7A4B">01 · FOUNDER POV</text>
+    <text x="24" y="122" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0C1F15">Global RPO Scaling</text>
+    <text x="24" y="152" font-family="system-ui, sans-serif" font-size="14" fill="#60786A">India &amp; UK Talent Playbook</text>
+    <rect x="24" y="182" width="282" height="10" rx="5" fill="#0B7A4B"/>
+    <rect x="24" y="206" width="220" height="10" rx="5" fill="#95D5B2"/>
+    <rect x="24" y="230" width="250" height="10" rx="5" fill="#D8F3DC"/>
+    <text x="24" y="278" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B7A4B">SWIPE FOR FRAMEWORK →</text>
+  </g>
+
+  <g filter="url(#digiShadow)" transform="translate(440, 495)">
+    <rect width="330" height="310" rx="20" fill="#FFFFFF"/>
+    <rect x="24" y="24" width="282" height="52" rx="12" fill="#0C1F15"/>
+    <text x="42" y="56" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#6EE7B7">02 · HIRING METRICS</text>
+    <!-- Bar Chart -->
+    <rect x="34" y="210" width="40" height="68" rx="6" fill="#D8F3DC"/>
+    <rect x="94" y="175" width="40" height="103" rx="6" fill="#95D5B2"/>
+    <rect x="154" y="140" width="40" height="138" rx="6" fill="#52B788"/>
+    <rect x="214" y="102" width="40" height="176" rx="6" fill="#0B7A4B"/>
+  </g>
+
+  <g filter="url(#digiShadow)" transform="translate(745, 95)">
+    <rect width="375" height="710" rx="24" fill="#FFFFFF" stroke="#D4E6D9" stroke-width="2"/>
+    <rect x="26" y="26" width="323" height="130" rx="16" fill="#0C1F15"/>
+    <circle cx="80" cy="91" r="32" fill="#10B981"/>
+    <text x="80" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#081C15">DC</text>
+    <text x="128" y="84" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">Digicomplish</text>
+    <text x="128" y="108" font-family="system-ui, sans-serif" font-size="12" fill="#A7F3D0">Corporate Brand Grid</text>
+    <text x="26" y="200" font-family="system-ui, sans-serif" font-size="13" font-weight="800" letter-spacing="1.5" fill="#0B7A4B">DELIVERABLES</text>
+    <rect x="26" y="220" width="323" height="78" rx="14" fill="#F4FAF6"/>
+    <text x="46" y="254" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0C1F15">Executive Profile Banners</text>
+    <text x="46" y="276" font-family="system-ui, sans-serif" font-size="12" fill="#60786A">Custom LinkedIn Cover System</text>
+    <rect x="26" y="314" width="323" height="78" rx="14" fill="#F4FAF6"/>
+    <text x="46" y="348" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0C1F15">Weekly Carousel Library</text>
+    <text x="46" y="370" font-family="system-ui, sans-serif" font-size="12" fill="#60786A">Modular Figma Slide Kit</text>
+    <rect x="26" y="408" width="323" height="78" rx="14" fill="#E6F5EB"/>
+    <text x="46" y="442" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0B7A4B">Quote &amp; Hiring Cards</text>
+    <text x="46" y="464" font-family="system-ui, sans-serif" font-size="12" fill="#385143">Consistent Brand Authority</text>
+    <rect x="26" y="520" width="323" height="160" rx="16" fill="#0B7A4B"/>
+    <text x="46" y="572" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#A7F3D0">TOOLS USED</text>
+    <text x="46" y="610" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Figma · Illustrator</text>
+    <text x="46" y="644" font-family="system-ui, sans-serif" font-size="16" fill="#D8F3DC">LinkedIn Editorial Suite</text>
+  </g>
+</svg>

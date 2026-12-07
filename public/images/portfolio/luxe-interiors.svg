@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FBF9"/>
+      <stop offset="100%" stop-color="#E7F2EB"/>
+    </linearGradient>
+    <filter id="archShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B2E1B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#archBg)"/>
+
+  <!-- Main Architectural Lookbook Spread -->
+  <g filter="url(#archShadow)" transform="translate(80, 90)">
+    <rect width="740" height="520" rx="22" fill="#FFFFFF"/>
+    <!-- Left Architectural Arch Graphic -->
+    <rect x="28" y="28" width="330" height="464" rx="16" fill="#1B4332"/>
+    <path d="M90 492 L90 220 A103 103 0 0 1 296 220 L296 492 Z" fill="#D8F3DC"/>
+    <path d="M126 492 L126 245 A67 67 0 0 1 260 245 L260 492 Z" fill="#52B788" opacity="0.5"/>
+    <circle cx="193" cy="240" r="32" fill="#FFFFFF"/>
+    <text x="54" y="76" font-family="Georgia, serif" font-size="20" fill="#FFFFFF">LUXE INTERIORS</text>
+    <text x="54" y="100" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2" fill="#95D5B2">ARCHITECTURE LOOKBOOK</text>
+
+    <!-- Right Editorial Specs & Moodboard -->
+    <text x="394" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#0B7A4B">PINTEREST &amp; INSTAGRAM 9-GRID</text>
+    <text x="394" y="122" font-family="Georgia, serif" font-size="34" fill="#0C1F15">Modernist</text>
+    <text x="394" y="162" font-family="Georgia, serif" font-size="34" fill="#0B7A4B">Living Spaces</text>
+    <rect x="394" y="192" width="310" height="1" fill="#E1ECE4"/>
+    <!-- Material Moodboard Tiles -->
+    <rect x="394" y="218" width="146" height="120" rx="14" fill="#E6F5EB"/>
+    <text x="412" y="294" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1B4332">Travertine</text>
+    <text x="412" y="314" font-family="system-ui, sans-serif" font-size="11" fill="#60786A">Warm Stone</text>
+    <rect x="558" y="218" width="146" height="120" rx="14" fill="#2D6A4F"/>
+    <text x="576" y="294" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Emerald Oak</text>
+    <text x="576" y="314" font-family="system-ui, sans-serif" font-size="11" fill="#B7E4C7">Bespoke Millwork</text>
+    <rect x="394" y="356" width="310" height="136" rx="16" fill="#F5FAF6" stroke="#D4E6D9"/>
+    <text x="418" y="398" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#0B7A4B">85+ High-Ticket Leads</text>
+    <text x="418" y="428" font-family="system-ui, sans-serif" font-size="14" fill="#385143">4.2x Profile Clicks · 92K Monthly Reach</text>
+    <text x="418" y="462" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#60786A">FIGMA · INDESIGN · PHOTOSHOP</text>
+  </g>
+
+  <!-- Overlapping Right Vertical Social Card -->
+  <g filter="url(#archShadow)" transform="translate(765, 230)">
+    <rect width="355" height="580" rx="26" fill="#0C1F15"/>
+    <rect x="24" y="24" width="307" height="270" rx="16" fill="#2D6A4F"/>
+    <!-- Minimalist Interior Sofa & Plant Silhouette -->
+    <rect x="54" y="200" width="247" height="52" rx="14" fill="#E6F5EB"/>
+    <rect x="74" y="168" width="207" height="38" rx="10" fill="#FFFFFF"/>
+    <circle cx="115" cy="110" r="34" fill="#95D5B2" opacity="0.85"/>
+    <text x="30" y="346" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#6EE7B7">CLIENT TESTIMONIAL CARD</text>
+    <text x="30" y="388" font-family="Georgia, serif" font-size="24" fill="#FFFFFF">“Curated 9-grid feed</text>
+    <text x="30" y="420" font-family="Georgia, serif" font-size="24" fill="#FFFFFF">that turned admirers</text>
+    <text x="30" y="452" font-family="Georgia, serif" font-size="24" fill="#6EE7B7">into studio clients.”</text>
+    <rect x="30" y="492" width="295" height="56" rx="14" fill="#10B981"/>
+    <text x="177" y="525" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#081C15">VIEW CASE STUDY</text>
+  </g>
+</svg>

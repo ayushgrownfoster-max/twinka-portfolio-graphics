@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="zenBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EBF8EF"/>
+      <stop offset="100%" stop-color="#C8EED6"/>
+    </linearGradient>
+    <filter id="uiShadow" x="-12%" y="-12%" width="128%" height="128%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#0B4F30" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#zenBg)"/>
+  <circle cx="980" cy="180" r="240" fill="#10B981" opacity="0.12"/>
+  <circle cx="200" cy="760" r="260" fill="#0B7A4B" opacity="0.1"/>
+
+  <!-- Left Phone Mockup -->
+  <g filter="url(#uiShadow)" transform="translate(130, 120) rotate(-4)">
+    <rect width="310" height="630" rx="44" fill="#0C1F15"/>
+    <rect x="14" y="14" width="282" height="602" rx="34" fill="#FFFFFF"/>
+    <rect x="106" y="26" width="98" height="22" rx="11" fill="#0C1F15"/>
+    <text x="34" y="90" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B7A4B">ZENITH FOCUS</text>
+    <text x="34" y="124" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#0C1F15">Deep Work</text>
+    <rect x="34" y="146" width="242" height="126" rx="20" fill="#0B7A4B"/>
+    <text x="54" y="184" font-family="system-ui, sans-serif" font-size="13" fill="#A7F3D0">Daily Focus Goal</text>
+    <text x="54" y="226" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">92%</text>
+    <rect x="54" y="242" width="198" height="10" rx="5" fill="#084C2E"/>
+    <rect x="54" y="242" width="176" height="10" rx="5" fill="#34D399"/>
+    <rect x="34" y="294" width="242" height="74" rx="16" fill="#F2FAF4"/>
+    <circle cx="64" cy="331" r="14" fill="#10B981"/>
+    <text x="90" y="326" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0C1F15">Design Sprint Deck</text>
+    <text x="90" y="346" font-family="system-ui, sans-serif" font-size="11" fill="#60786A">45 min remaining</text>
+    <rect x="34" y="384" width="242" height="74" rx="16" fill="#F2FAF4"/>
+    <circle cx="64" cy="421" r="14" fill="#0B7A4B"/>
+    <text x="90" y="416" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0C1F15">App Launch Teaser</text>
+    <text x="90" y="436" font-family="system-ui, sans-serif" font-size="11" fill="#60786A">Completed ✓</text>
+    <rect x="34" y="484" width="242" height="52" rx="26" fill="#0C1F15"/>
+    <text x="155" y="516" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Start Timer →</text>
+  </g>
+
+  <!-- Center Floating Feature UI Cards -->
+  <g filter="url(#uiShadow)" transform="translate(500, 95)">
+    <rect width="580" height="320" rx="28" fill="#FFFFFF" stroke="#D4E6D9" stroke-width="2"/>
+    <rect x="32" y="32" width="190" height="30" rx="15" fill="#E6F5EB"/>
+    <text x="127" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#0B7A4B">APP LAUNCH CAMPAIGN</text>
+    <text x="32" y="108" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#0C1F15">Zenith Productivity App</text>
+    <text x="32" y="144" font-family="system-ui, sans-serif" font-size="17" fill="#385143">3D UI Mockups · 12 Feature Carousels · Countdown Teasers</text>
+    <g transform="translate(32, 184)">
+      <rect x="0" y="0" width="164" height="102" rx="18" fill="#F2FAF4"/>
+      <text x="20" y="48" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#0B7A4B">50K+</text>
+      <text x="20" y="76" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#385143">Pre-Orders</text>
+
+      <rect x="180" y="0" width="164" height="102" rx="18" fill="#0B7A4B"/>
+      <text x="200" y="48" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">12</text>
+      <text x="200" y="76" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#A7F3D0">Feature Decks</text>
+
+      <rect x="360" y="0" width="156" height="102" rx="18" fill="#0C1F15"/>
+      <text x="380" y="48" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#34D399">4.9%</text>
+      <text x="380" y="76" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#D8F3DC">Profile Visit Rate</text>
+    </g>
+  </g>
+
+  <!-- Bottom Right Floating Carousel Preview -->
+  <g filter="url(#uiShadow)" transform="translate(540, 455)">
+    <rect width="540" height="330" rx="28" fill="#0B7A4B"/>
+    <text x="36" y="54" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#A7F3D0">FIGMA · BLENDER · PHOTOSHOP</text>
+    <text x="36" y="96" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">Feature Breakdown Cards</text>
+    <!-- Mini Widget Grid -->
+    <rect x="36" y="130" width="146" height="164" rx="18" fill="#FFFFFF"/>
+    <rect x="52" y="150" width="54" height="18" rx="9" fill="#E6F5EB"/>
+    <text x="52" y="206" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0C1F15">01</text>
+    <text x="52" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B7A4B">Smart Sync</text>
+    <rect x="52" y="252" width="110" height="8" rx="4" fill="#D8F3DC"/>
+
+    <rect x="198" y="130" width="146" height="164" rx="18" fill="#D8F3DC"/>
+    <rect x="214" y="150" width="54" height="18" rx="9" fill="#0B7A4B"/>
+    <text x="214" y="206" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#0C1F15">02</text>
+    <text x="214" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1B4332">Focus Mode</text>
+    <rect x="214" y="252" width="110" height="8" rx="4" fill="#95D5B2"/>
+
+    <rect x="360" y="130" width="144" height="164" rx="18" fill="#081C15"/>
+    <rect x="376" y="150" width="54" height="18" rx="9" fill="#10B981"/>
+    <text x="376" y="206" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">03</text>
+    <text x="376" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#6EE7B7">Live Widgets</text>
+    <rect x="376" y="252" width="108" height="8" rx="4" fill="#1B4332"/>
+  </g>
+</svg>

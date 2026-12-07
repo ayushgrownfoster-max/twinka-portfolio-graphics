@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="glowBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FCF8"/>
+      <stop offset="100%" stop-color="#E4F4E9"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#0C2D1B" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#glowBg)"/>
+  <!-- Delicate Botanical Line Art Background -->
+  <path d="M90 120 C190 220, 220 380, 140 520" stroke="#95D5B2" stroke-width="2.5" fill="none"/>
+  <path d="M140 200 C190 180, 230 220, 175 260 C140 245, 130 220, 140 200 Z" stroke="#74C69D" stroke-width="2" fill="none"/>
+  <path d="M1080 680 C970 590, 960 440, 1040 310" stroke="#95D5B2" stroke-width="2.5" fill="none"/>
+
+  <!-- Left Feed Mockup Frame -->
+  <g filter="url(#cardShadow)" transform="translate(110, 95)">
+    <rect width="360" height="710" rx="34" fill="#FFFFFF" stroke="#D4E6D9" stroke-width="2"/>
+    <text x="34" y="54" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1B4332">GLOW BOTANICALS</text>
+    <text x="34" y="76" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#52B788">ORGANIC SKINCARE IDENTITY</text>
+    <!-- 3x3 Feed Grid -->
+    <g transform="translate(30, 102)">
+      <rect x="0" y="0" width="94" height="94" rx="10" fill="#E6F5EB"/>
+      <rect x="103" y="0" width="94" height="94" rx="10" fill="#1B4332"/>
+      <rect x="206" y="0" width="94" height="94" rx="10" fill="#D8F3DC"/>
+      <rect x="0" y="103" width="94" height="94" rx="10" fill="#2D6A4F"/>
+      <rect x="103" y="103" width="94" height="94" rx="10" fill="#F4FAF5" stroke="#B7E4C7"/>
+      <rect x="206" y="103" width="94" height="94" rx="10" fill="#40916C"/>
+      <rect x="0" y="206" width="94" height="94" rx="10" fill="#D8F3DC"/>
+      <rect x="103" y="206" width="94" height="94" rx="10" fill="#52B788"/>
+      <rect x="206" y="206" width="94" height="94" rx="10" fill="#E6F5EB"/>
+      <!-- Mini icons inside grid -->
+      <rect x="137" y="22" width="26" height="50" rx="6" fill="#95D5B2"/>
+      <circle cx="150" cy="150" r="24" stroke="#1B4332" stroke-width="2" fill="none"/>
+      <text x="47" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1B4332">RITUAL</text>
+      <text x="253" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1B4332">PURE</text>
+      <text x="47" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">SERUM</text>
+      <text x="253" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">GLOW</text>
+    </g>
+    <!-- Product Dropper Illustration Card -->
+    <rect x="30" y="432" width="300" height="175" rx="18" fill="#F2FAF4"/>
+    <rect x="155" y="465" width="50" height="110" rx="12" fill="#40916C" opacity="0.88"/>
+    <rect x="168" y="448" width="24" height="20" rx="4" fill="#1B4332"/>
+    <rect x="174" y="436" width="12" height="14" rx="6" fill="#2D6A4F"/>
+    <rect x="163" y="495" width="34" height="52" rx="4" fill="#FFFFFF"/>
+    <text x="180" y="525" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#1B4332">GLOW</text>
+    <text x="30" y="646" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#0C1F15">45 Custom Brand Templates</text>
+    <text x="30" y="672" font-family="system-ui, sans-serif" font-size="13" fill="#385143">+240% Story Interactions · 100% Consistency</text>
+  </g>
+
+  <!-- Right Top Story Card -->
+  <g filter="url(#cardShadow)" transform="translate(530, 105)">
+    <rect width="560" height="320" rx="26" fill="#FFFFFF"/>
+    <rect x="26" y="26" width="220" height="268" rx="18" fill="#1B4332"/>
+    <circle cx="136" cy="145" r="64" fill="#2D6A4F"/>
+    <path d="M136 96 C165 120, 165 170, 136 196 C107 170, 107 120, 136 96 Z" fill="#95D5B2"/>
+    <text x="136" y="256" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#FFFFFF">Botanical Elixir</text>
+    <text x="276" y="74" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#0B7A4B">INGREDIENT SPOTLIGHT</text>
+    <text x="276" y="116" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#0C1F15">Cold-Pressed</text>
+    <text x="276" y="152" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#0B7A4B">Green Tea &amp; Cica</text>
+    <rect x="276" y="182" width="248" height="44" rx="12" fill="#F2FAF4"/>
+    <text x="294" y="209" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#274032">✓ Before / After Story Proof Frames</text>
+    <rect x="276" y="238" width="248" height="44" rx="12" fill="#E6F5EB"/>
+    <text x="294" y="265" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0B7A4B">✓ Custom Line-Art Botanical Suite</text>
+  </g>
+
+  <!-- Right Bottom Palette & Kit Card -->
+  <g filter="url(#cardShadow)" transform="translate(530, 465)">
+    <rect width="560" height="330" rx="26" fill="#0B7A4B"/>
+    <text x="36" y="56" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#A7F3D0">SOCIAL IDENTITY SYSTEM</text>
+    <text x="36" y="96" font-family="Georgia, serif" font-size="32" fill="#FFFFFF">Serene Skin, Unified Feed</text>
+    <!-- Color Swatches -->
+    <g transform="translate(36, 134)">
+      <rect x="0" y="0" width="90" height="90" rx="16" fill="#FFFFFF"/>
+      <rect x="104" y="0" width="90" height="90" rx="16" fill="#D8F3DC"/>
+      <rect x="208" y="0" width="90" height="90" rx="16" fill="#74C69D"/>
+      <rect x="312" y="0" width="90" height="90" rx="16" fill="#2D6A4F"/>
+      <rect x="416" y="0" width="74" height="90" rx="16" fill="#081C15"/>
+    </g>
+    <text x="36" y="276" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#D8F3DC">Figma · Lightroom · Adobe Photoshop</text>
+    <text x="36" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#A7F3D0">Packaging &amp; Social Kit · +240% Story Engagement</text>
+  </g>
+</svg>

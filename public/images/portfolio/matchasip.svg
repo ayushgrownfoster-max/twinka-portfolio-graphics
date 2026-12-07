@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FAF3"/>
+      <stop offset="100%" stop-color="#DDF2E1"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B3B22" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="1050" cy="140" r="220" fill="#74C69D" opacity="0.2"/>
+  <circle cx="150" cy="790" r="260" fill="#2D6A4F" opacity="0.1"/>
+
+  <!-- Card 1: Retro Pop Recipe Cover -->
+  <g filter="url(#shadow)" transform="translate(80, 110) rotate(-3)">
+    <rect width="320" height="420" rx="24" fill="#1B4332"/>
+    <rect x="20" y="20" width="280" height="220" rx="16" fill="#95D5B2"/>
+    <!-- Matcha Cup Illustration -->
+    <rect x="115" y="75" width="90" height="125" rx="14" fill="#FFFFFF" opacity="0.92"/>
+    <rect x="122" y="105" width="76" height="88" rx="10" fill="#40916C"/>
+    <rect x="122" y="88" width="76" height="22" rx="6" fill="#E9F5EC"/>
+    <rect x="156" y="45" width="8" height="75" rx="4" fill="#1B4332" transform="rotate(10 160 75)"/>
+    <circle cx="145" cy="145" r="10" fill="#74C69D" opacity="0.7"/>
+    <circle cx="172" cy="160" r="8" fill="#B7E4C7" opacity="0.7"/>
+    <text x="28" y="286" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5" fill="#95D5B2">VIRAL RECIPE CAROUSEL</text>
+    <text x="28" y="326" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">Iced Oat</text>
+    <text x="28" y="362" font-family="system-ui, sans-serif" font-size="30" font-weight="800" fill="#D8F3DC">MatchaSip</text>
+    <rect x="28" y="382" width="110" height="22" rx="11" fill="#52B788"/>
+    <text x="44" y="397" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#081C15">SWIPE 01 / 06</text>
+  </g>
+
+  <!-- Card 2: Center Hero Packaging + Infographic -->
+  <g filter="url(#shadow)" transform="translate(430, 85)">
+    <rect width="340" height="480" rx="26" fill="#FFFFFF" stroke="#B7E4C7" stroke-width="2"/>
+    <rect x="22" y="22" width="296" height="54" rx="14" fill="#E6F5EB"/>
+    <text x="42" y="55" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#0B7A4B">MATCHASIP ORGANICS</text>
+    <circle cx="290" cy="49" r="10" fill="#0B7A4B"/>
+    <!-- Matcha Tin -->
+    <rect x="95" y="108" width="150" height="175" rx="22" fill="#2D6A4F"/>
+    <rect x="95" y="108" width="150" height="32" rx="12" fill="#1B4332"/>
+    <rect x="112" y="155" width="116" height="90" rx="12" fill="#F8FDF9"/>
+    <text x="170" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#1B4332">CEREMONIAL</text>
+    <text x="170" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#40916C">GRADE MATCHA</text>
+    <rect x="135" y="225" width="70" height="8" rx="4" fill="#95D5B2"/>
+    <!-- Infographic Bars -->
+    <text x="32" y="325" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#0C1F15">10x Community Shares</text>
+    <rect x="32" y="344" width="276" height="18" rx="9" fill="#EEF7F0"/>
+    <rect x="32" y="344" width="236" height="18" rx="9" fill="#0B7A4B"/>
+    <text x="32" y="392" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#385143">1.4M+ Organic Views · +38% Growth</text>
+    <rect x="32" y="416" width="130" height="40" rx="12" fill="#0B7A4B"/>
+    <text x="97" y="441" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1,200+ Orders</text>
+    <rect x="176" y="416" width="132" height="40" rx="12" fill="#E6F5EB"/>
+    <text x="242" y="441" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0B7A4B">Save Recipe</text>
+  </g>
+
+  <!-- Card 3: Right Benefit Infographic Card -->
+  <g filter="url(#shadow)" transform="translate(815, 165) rotate(4)">
+    <rect width="300" height="390" rx="24" fill="#FFFFFF"/>
+    <rect x="20" y="20" width="260" height="90" rx="16" fill="#0B7A4B"/>
+    <text x="38" y="56" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#A7F3D0">INFOGRAPHIC SLIDE 03</text>
+    <text x="38" y="88" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">Clean Energy</text>
+    <g transform="translate(24, 134)">
+      <rect width="252" height="62" rx="12" fill="#F2FAF4"/>
+      <circle cx="32" cy="31" r="14" fill="#52B788"/>
+      <text x="60" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0C1F15">137x Antioxidants</text>
+      <text x="60" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#60786A">Stone-ground Uji leaves</text>
+    </g>
+    <g transform="translate(24, 210)">
+      <rect width="252" height="62" rx="12" fill="#F2FAF4"/>
+      <circle cx="32" cy="31" r="14" fill="#2D6A4F"/>
+      <text x="60" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0C1F15">Zero Afternoon Crash</text>
+      <text x="60" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#60786A">Balanced L-Theanine focus</text>
+    </g>
+    <g transform="translate(24, 286)">
+      <rect width="252" height="62" rx="12" fill="#E6F5EB"/>
+      <circle cx="32" cy="31" r="14" fill="#0B7A4B"/>
+      <text x="60" y="28" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B7A4B">10x Carousel Saves</text>
+      <text x="60" y="46" font-family="system-ui, sans-serif" font-size="11" fill="#385143">High-retention visual pacing</text>
+    </g>
+  </g>
+
+  <!-- Bottom Editorial Strip -->
+  <g filter="url(#shadow)" transform="translate(120, 625)">
+    <rect width="960" height="175" rx="24" fill="#0C1F15"/>
+    <text x="48" y="64" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5" fill="#6EE7B7">D2C BEVERAGE · SOCIAL MEDIA MARKETING &amp; CAROUSELS</text>
+    <text x="48" y="108" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">MatchaSip Organics Viral Growth Kit</text>
+    <text x="48" y="142" font-family="system-ui, sans-serif" font-size="16" fill="#A7F3D0">Retro-Pop Recipe Guides · Reel Thumbnails · 1.4M+ Organic Views</text>
+    <rect x="760" y="54" width="160" height="64" rx="16" fill="#10B981"/>
+    <text x="840" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#081C15">1.4M+</text>
+    <text x="840" y="104" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#081C15">ORGANIC VIEWS</text>
+  </g>
+</svg>

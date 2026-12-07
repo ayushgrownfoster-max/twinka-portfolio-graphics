@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="avBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B7A4B"/>
+      <stop offset="100%" stop-color="#064026"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="200" fill="url(#avBg)"/>
+  <circle cx="310" cy="95" r="70" fill="#34D399" opacity="0.22"/>
+  <circle cx="95" cy="315" r="85" fill="#10B981" opacity="0.2"/>
+  <!-- Stylized Editorial Studio Silhouette & Monogram -->
+  <circle cx="200" cy="148" r="56" fill="#E6F5EB"/>
+  <path d="M102 356 C106 274, 152 232, 200 232 C248 232, 294 274, 298 356 Z" fill="#FFFFFF"/>
+  <text x="200" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="42" font-weight="900" fill="#0B7A4B">TS</text>
+  <rect x="148" y="282" width="104" height="32" rx="16" fill="#0B7A4B"/>
+  <text x="200" y="303" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">CREATIVE</text>
+</svg>
